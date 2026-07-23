@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --color-background: #F5F1EB;
+  --color-foreground: #1A2820;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1A2820;
+  --color-primary: #1A3D2B;
+  --color-primary-foreground: #F5F1EB;
+  --color-secondary: #EAE5DC;
+  --color-secondary-foreground: #1A2820;
+  --color-muted: #EDE8DF;
+  --color-muted-foreground: #6B7B6E;
+  --color-accent: #C4714A;
+  --color-accent-foreground: #FFFFFF;
+  --color-border: #D6D0C6;
+  --color-ring: #1A3D2B;
+  --color-sage: #8FA897;
+  --color-gold: #B89B5A;
+  --color-stone: #9B9389;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-lg: 16px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Manrope', system-ui, sans-serif;
+  background-color: #F5F1EB;
+  color: #1A2820;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D0C6;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9B9389;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
